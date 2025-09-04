@@ -1,0 +1,69 @@
+body {
+  padding: 1.4rem 1.4rem;
+}
+
+.galeri-card {
+  max-height: 400px;
+  overflow: hidden;
+  background-color: #000; 
+}
+
+.galeri-card .card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.overlay-center {
+  background: rgba(0, 0, 0, 0.4); 
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+.galeri-card .card-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.galeri-card .card-text {
+  font-size: 1.2rem;
+}
+
+.label {
+  font-weight: 600;
+  color: #000; /* opsional: bisa disesuaikan */
+}
+
+.section-title {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-size: 2.2rem;
+  color: #2c3e50;
+}
+
+.section-subtitle {
+  font-size: 1.1rem;
+  color: #7f8c8d;
+  margin-top: -10px;
+}
+
+.visi-box, .misi-box {
+  background-color: #f8f9fa;
+  border-left: 5px solid #0d6efd;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+.misi-list {
+  padding-left: 1.2rem;
+  list-style: disc;
+}
+
+.misi-list li {
+  margin-bottom: 0.5rem;
+  line-height: 1.6;
+}
